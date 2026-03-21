@@ -1,5 +1,14 @@
 {
   "image": "mcr.microsoft.com/devcontainers/universal:2",
-  "forwardPorts": [3000],
   "features": {}
+}
+
+"forwardPorts": [3000,4444],
+"portsAttributes": {
+  "3000": {
+    "label": "hello"
+  },
+  "4444": {
+    "label": "app-pro-preview"
+  }
 }
